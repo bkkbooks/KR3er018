@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3er018/v1
 canonical_location: https://kanripo.org/bkk/KR3er018/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 丹溪心法
   identifiers:
@@ -16,20 +16,20 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er018_000.yaml, hash: 'sha256:05fcc5bcc7b786fb2f0c2126f29eca7584d049b050154f2b8a8c8eb0f6fbf887'}
-  - {seq: 1, filename: KR3er018_001.yaml, hash: 'sha256:f26722110d0ae151ad6fb7148a010b1f2510961c094d2911f6de60d136f172f4'}
-  - {seq: 2, filename: KR3er018_002.yaml, hash: 'sha256:bdeabf27638616c397db593a47db76b4afd3cfb5960bd7a96a479331bccada59'}
-  - {seq: 3, filename: KR3er018_003.yaml, hash: 'sha256:5981998bbec6e508cbedb0a7fdade22ecd04332ed2d25c34db605000df2c9697'}
-  - {seq: 4, filename: KR3er018_004.yaml, hash: 'sha256:8031f18405dc5bb7943e3a0da6f3950c16ff319242d35e646e37143404532795'}
-  - {seq: 5, filename: KR3er018_005.yaml, hash: 'sha256:b57ba7c6e53ed5d575a07f352afa967d7f80d387bb93186b1aa254e6dfe5af24'}
-  - {seq: 0, filename: KR3er018_000.yaml, hash: 'sha256:05fcc5bcc7b786fb2f0c2126f29eca7584d049b050154f2b8a8c8eb0f6fbf887'}
+  - {seq: 0, filename: KR3er018_000.yaml, hash: 'sha256:b6dc89caa47dad4d59cd1d0fd3315ce69ee619d7ef3895b0239a337c299800bc'}
+  - {seq: 1, filename: KR3er018_001.yaml, hash: 'sha256:8faf330192a4d239c19a2efd78edc0e6945be0e32b49823bb5f89f920a441d68'}
+  - {seq: 2, filename: KR3er018_002.yaml, hash: 'sha256:94a0c2dbaabb0c00f84e28885cdc5391c0e2f5b958d24fc856f8c76b8ad15cf6'}
+  - {seq: 3, filename: KR3er018_003.yaml, hash: 'sha256:674a3ae397ecd8ad646a19e5f4e4c9466af817c8634fedfd6cdebf6b31fbb2e3'}
+  - {seq: 4, filename: KR3er018_004.yaml, hash: 'sha256:c8923063dd6bfa5d6e52d188e5ef355179ac9e7f9098c2162f5009b03b2aca9d'}
+  - {seq: 5, filename: KR3er018_005.yaml, hash: 'sha256:18ca5347806e48ed4890a6c2746adafd59a5fda63aafe1c6af32a45a6ed8d4be'}
+  - {seq: 0, filename: KR3er018_000.yaml, hash: 'sha256:b6dc89caa47dad4d59cd1d0fd3315ce69ee619d7ef3895b0239a337c299800bc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er018_000.markers.yaml, hash: 'sha256:e001a9c1ddb6fd57226b9cc57842da91585a700fa8cac63b2384cd3110d3739a'}
-  - {seq: 1, role: markers, filename: assets/KR3er018_001.markers.yaml, hash: 'sha256:0d59d2ddba6dbd2df344b5779657ad8abd1b661cf2ec03a3e4d6d81e90450781'}
-  - {seq: 2, role: markers, filename: assets/KR3er018_002.markers.yaml, hash: 'sha256:433c391bef3ce733e6b5e5883fb4994cf95a2d51e1ea5b5be02365ee7347c583'}
-  - {seq: 3, role: markers, filename: assets/KR3er018_003.markers.yaml, hash: 'sha256:a29009e712d893f1cf65bbef455f492e6315b57770119e0f39fd0db5b08b6006'}
-  - {seq: 4, role: markers, filename: assets/KR3er018_004.markers.yaml, hash: 'sha256:f4f1cd48790d808a20b7b6ac392fee305c98c1af4ade571c9eeb2347f7aeb5c0'}
-  - {seq: 5, role: markers, filename: assets/KR3er018_005.markers.yaml, hash: 'sha256:1c4e0f636b1c279290fef5fe7709b31a8f67297ac4d39607a03af139cf667980'}
+  - {seq: 0, role: markers, filename: assets/KR3er018_000.markers.yaml, hash: 'sha256:e8cb02c1503bb08c9482e67617d5993e8750d70fc07de2995b3a13b8e6d28fbd'}
+  - {seq: 1, role: markers, filename: assets/KR3er018_001.markers.yaml, hash: 'sha256:50f02771ba50a5dbf9d23909c8f01357decf7f9cc8eb1d977be87f7e0b5de210'}
+  - {seq: 2, role: markers, filename: assets/KR3er018_002.markers.yaml, hash: 'sha256:97862ed13aeab1260b71972d302a8416d453f6862451349e50e3931e513882f5'}
+  - {seq: 3, role: markers, filename: assets/KR3er018_003.markers.yaml, hash: 'sha256:dbcace7185d9273361aa42424b07065e0405584afa5d2d3a4099cc8b1fc48016'}
+  - {seq: 4, role: markers, filename: assets/KR3er018_004.markers.yaml, hash: 'sha256:11c12112134462b2c042611ab7926b8e141a675905fbb4422b30b7ed7b084db1'}
+  - {seq: 5, role: markers, filename: assets/KR3er018_005.markers.yaml, hash: 'sha256:22e1ac63f3352d84bb225b8a325123cb44e33ae1a2a620e757b34d2aee9e32c5'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1321,4 +1321,7 @@ table_of_contents:
   label: 丹溪翁傳
   type: section
   level: 2
-hash: sha256:a4827c2a104df0d078f0a23aa27e6b907a11c58874049667c05f763b78754c18
+hash: sha256:36bfe6136c9b58ceb1dd56143d2a3a3e8f3cf7501ad0aea4c127ed3c21cec523
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
