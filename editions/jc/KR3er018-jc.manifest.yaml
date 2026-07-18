@@ -25,12 +25,11 @@ assets:
   - {seq: 0, filename: KR3er018_000-jc.yaml, hash: 'sha256:05fcc5bcc7b786fb2f0c2126f29eca7584d049b050154f2b8a8c8eb0f6fbf887'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3er018_000-jc.markers.yaml, hash: 'sha256:7a64164c8c30ebf535e7f682d27212a78ea57a2f58991c30f043dbfa6cf48ce6'}
-  - {seq: 1, role: markers, filename: assets/KR3er018_001-jc.markers.yaml, hash: 'sha256:e354d167beb1c3216e3e911f2dfda7d6df31465ea64c38bd87cc8e00493e5357'}
-  - {seq: 2, role: markers, filename: assets/KR3er018_002-jc.markers.yaml, hash: 'sha256:c44f7eeb04919ecef761be3970c286fbe3d6c82cd6348f4f24cbdf6caa813e99'}
-  - {seq: 3, role: markers, filename: assets/KR3er018_003-jc.markers.yaml, hash: 'sha256:d9a2d1910892ea025c0d14c6539888365d0b62772fc6fa7d4737c9297776d873'}
-  - {seq: 4, role: markers, filename: assets/KR3er018_004-jc.markers.yaml, hash: 'sha256:2aa044af615ae090e203d270f0a6c9af10626e614d4160d958bf0cb99c3e6751'}
-  - {seq: 5, role: markers, filename: assets/KR3er018_005-jc.markers.yaml, hash: 'sha256:2a05013812efc1314c182189d35f5373505d8e4278f0ff73df2891fe14c98760'}
-  - {seq: 0, role: markers, filename: assets/KR3er018_000-jc.markers.yaml, hash: 'sha256:7a64164c8c30ebf535e7f682d27212a78ea57a2f58991c30f043dbfa6cf48ce6'}
+  - {seq: 1, role: markers, filename: assets/KR3er018_001-jc.markers.yaml, hash: 'sha256:ae5e1d437149b278faf7d401738f7770e172332d6cea2063d17ba015dd89d378'}
+  - {seq: 2, role: markers, filename: assets/KR3er018_002-jc.markers.yaml, hash: 'sha256:4ea8cb5fd5169fb0562a5ed8fc5bb28a378ff0574d865150bad45822adf3c654'}
+  - {seq: 3, role: markers, filename: assets/KR3er018_003-jc.markers.yaml, hash: 'sha256:cfa9391665bc199c5b303c8ad4549e10db415768fb35f0564c5c470469913566'}
+  - {seq: 4, role: markers, filename: assets/KR3er018_004-jc.markers.yaml, hash: 'sha256:be7015ea3139eb1e251ab7d6df3c37356d185c1d743c3a1b25a2763796c91388'}
+  - {seq: 5, role: markers, filename: assets/KR3er018_005-jc.markers.yaml, hash: 'sha256:feb4b3813533961f51943b8488ec5a6af6d13e894fe2362f792fe860c921838d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1322,4 +1321,4 @@ table_of_contents:
   label: 丹溪翁傳
   type: section
   level: 2
-hash: sha256:5f3f2794bd89ae113bf6876b214d059b01c6523bc52bf4da0f1c8a3e89870aa2
+hash: sha256:29aa46fa28d4169770a898f975a24a8f3f1ed6254f5358430725002b3eae780d
